@@ -48,7 +48,6 @@ export def LighterFullSetup(vimplug_dir: Dirpath)
 
 	# File explorer
 	legacy Plug 'preservim/nerdtree'
-	legacy Plug 'ryanoasis/vim-devicons'
 
 	# Fuzzy finder
 	legacy Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
@@ -70,7 +69,7 @@ export def LighterFullSetup(vimplug_dir: Dirpath)
 	legacy Plug 'junegunn/vim-easy-align'
 
 	# Auto typing
-	legacy Plug 'tpope/vim-commentary'
+	# legacy Plug 'tpope/vim-commentary'
 	legacy Plug 'tpope/vim-surround'
 	legacy Plug 'tpope/vim-endwise'
 	legacy Plug 'jiangmiao/auto-pairs'
@@ -84,6 +83,7 @@ export def LighterFullSetup(vimplug_dir: Dirpath)
 	legacy Plug 'romainl/vim-cool'
 	legacy Plug 'roxma/vim-paste-easy'
 	legacy Plug 'kshenoy/vim-signature'
+	legacy Plug 'ryanoasis/vim-devicons'
 
 	g:plug#end()
 enddef
@@ -124,10 +124,6 @@ export def FullSetup(vimplug_dir: Dirpath)
 	###############################
 	# https://github.com/preservim/nerdtree
 	legacy Plug 'preservim/nerdtree'
-
-	### unicode icons for the explorer
-	# https://github.com/ryanoasis/vim-devicons
-	legacy Plug 'ryanoasis/vim-devicons'
 
 	# https://github.com/habamax/vim-dir
 	# legacy Plug 'habamax/vim-dir'
@@ -338,7 +334,7 @@ export def FullSetup(vimplug_dir: Dirpath)
 	# legacy Plug 'preservim/nerdcommenter'
 	
 	# https://github.com/tpope/vim-commentary
-	legacy Plug 'tpope/vim-commentary'
+	# legacy Plug 'tpope/vim-commentary'
 
 	# packadd comment
 	# :help usr_05.txt
@@ -644,6 +640,11 @@ export def FullSetup(vimplug_dir: Dirpath)
 
 	# https://github.com/sedm0784/vim-rainbow-trails.git
 	legacy Plug 'sedm0784/vim-rainbow-trails'
+
+	### unicode icons for the explorer
+	### the authors recommend this plugin to be loaded as the very last one
+	# https://github.com/ryanoasis/vim-devicons
+	legacy Plug 'ryanoasis/vim-devicons'
 
 	# https://github.com/ubaldot/vim-outline
 	# legacy Plug 'ubaldot/vim-outline'

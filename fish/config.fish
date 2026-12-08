@@ -48,6 +48,8 @@ if status is-interactive
 		set LINUX_DISTRO_NAME (cat /etc/os-release | grep "^NAME" | awk -F"=" '{ print $2 }' | tr -d "'")
 	end
 
+	set -x BUN_INSTALL "$HOME/.bun"
+
 
 
 	#######################################
@@ -60,7 +62,8 @@ if status is-interactive
 		"$HOME/.yarn/bin" \
 		"/opt/riscv/bin" \
 		"/opt/riscv32/bin" \
-		"/usr/local/texlive/$(date +%Y)/bin/x86_64-linux"
+		"/usr/local/texlive/$(date +%Y)/bin/x86_64-linux" \
+		"$BUN_INSTALL/bin"
 
 	for dirpath in $add_to_path
 		if test -d $dirpath; and not contains $dirpath $PATH

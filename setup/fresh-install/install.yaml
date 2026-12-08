@@ -42,6 +42,8 @@ mybuild:
     curl:
       - ventoy
       - lua-language-server
+      - bun
+      - claude
     cargo:
       - typst
 

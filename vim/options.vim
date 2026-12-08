@@ -3,11 +3,19 @@ vim9script
 # enable filetype recognition, plugins for filetypes and indent files
 filetype plugin indent on
 
-# load package 'editorconfig' (shipped with vim)
-# packadd editorconfig
+# load packages shipped with vim
+# :help package-<PKGNAME>
+## support for .editorconfig file
+packadd editorconfig
+## toggling comments through gc
+packadd comment
+## automatically execute :nohlsearch after 'updatetime' or getting into Insert mode
+# packadd nohlsearch
+## briefly highlights the affected region of the last yank command
+# packadd hlyank
 
 # turn on syntax highlighting for different filetypes
-# syntax on
+syntax on
 
 # folder to store '~' files
 # if !empty($MYVIM_BACKUP_DIR)

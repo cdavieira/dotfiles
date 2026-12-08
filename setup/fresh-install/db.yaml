@@ -618,6 +618,18 @@ packages:
     - name: ventoy
       url: https://sourceforge.net/projects/ventoy/files/v1.1.05
 
+    - name: bun
+      url: https://bun.com/install
+
+    - name: claude
+      url: https://claude.ai/install.sh
+
+    - name: cargo
+      url: https://sh.rustup.rs
+
+    - name: ollama
+      url: https://ollama.com/install.sh
+
 
   yarn:
     - name: typescript-language-server

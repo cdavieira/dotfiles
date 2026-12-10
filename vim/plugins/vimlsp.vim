@@ -272,8 +272,9 @@ def On_lsp_buffer_enabled(): void
 	if exists('+tagfunc') | setlocal tagfunc=lsp#tagfunc | endif
 
 	# peek- infixable
-	nnoremap <buffer> <leader>a <plug>(lsp-declaration)
-	nnoremap <buffer> <leader>d <plug>(lsp-definition)
+	nnoremap <buffer> <leader>a <plug>(lsp-code-action)
+	nnoremap <buffer> <leader>d <plug>(lsp-declaration)
+	nnoremap <buffer> <leader>D <plug>(lsp-definition)
 	nnoremap <buffer> <leader>g <plug>(lsp-implementation)
 	nnoremap <buffer> <leader>t <plug>(lsp-type-definition)
 	nnoremap <buffer> <leader>h <plug>(lsp-type-hierarchy)
@@ -286,9 +287,8 @@ def On_lsp_buffer_enabled(): void
 	nnoremap <buffer> <leader>i <plug>(lsp-document-diagnostics)
 	nnoremap <buffer> <leader>w <plug>(lsp-preview-focus)
 	nnoremap <buffer> <leader>l <plug>(lsp-preview-close)
-	nnoremap <buffer> <leader>j <plug>(lsp-rename)
+	nnoremap <buffer> <leader>r <plug>(lsp-rename)
 
-	# nnoremap <buffer> <leader>z <plug>(lsp-code-action)
 	# nnoremap <buffer> <leader>y <plug>(lsp-references)
 	# nnoremap <buffer> <leader>x <plug>(lsp-code-lens)
 	# nnoremap <buffer> <leader>w <plug>(lsp-next-diagnostic)

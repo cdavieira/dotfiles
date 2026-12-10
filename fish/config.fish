@@ -63,7 +63,8 @@ if status is-interactive
 		"/opt/riscv/bin" \
 		"/opt/riscv32/bin" \
 		"/usr/local/texlive/$(date +%Y)/bin/x86_64-linux" \
-		"$BUN_INSTALL/bin"
+		"$BUN_INSTALL/bin" \
+		"$HOME/.opencode/bin"
 
 	for dirpath in $add_to_path
 		if test -d $dirpath; and not contains $dirpath $PATH

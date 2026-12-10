@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Osu
+Comment=the bestest free-to-win rhythm game
+Exec=/home/carlos/Desktop/osu.AppImage
+Path=/home/carlos/.local/share/osu/
+Icon=/home/carlos/repos/dotfiles/desktop/osu.png
+Terminal=false
+Type=Application
+Categories=Game;

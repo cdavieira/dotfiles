@@ -18,6 +18,7 @@ const CUSTOM_PLUGIN_CONFIGS = [
 	'ale',
 	'airline',
 	'vimwiki',
+	# 'vimautoformat',
 ]
 
 const PREFERRED_COLORSCHEMES = [

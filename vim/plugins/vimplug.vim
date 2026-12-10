@@ -320,7 +320,7 @@ export def FullSetup(vimplug_dir: Dirpath)
 	# legacy Plug 'rhysd/vim-clang-format'
 
 	# https://github.com/prettier/vim-prettier
-	# legacy Plug 'prettier/vim-prettier'
+	legacy Plug 'prettier/vim-prettier'
 
 	# :help gq
 	# :help format-comments

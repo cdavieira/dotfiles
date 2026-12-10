@@ -1,5 +1,9 @@
 vim9script
 
+# How to run this example
+# :packadd packt
+# (in normal mode) <Space>k
+
 # fnameescape
 # fnamemodify
 # glob
